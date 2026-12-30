@@ -1,8 +1,8 @@
 # Byte Golf: swap the case of every ASCII letter
 
-[![Competition](https://make.fun/api/competitions/u-hazel-marten-61-8892-byte-golf-swap-the-case-of-4075c82e/badge/competition.svg)](https://make.fun/bounty/u-hazel-marten-61-8892-byte-golf-swap-the-case-of-4075c82e)
-[![Rank](https://make.fun/api/competitions/u-hazel-marten-61-8892-byte-golf-swap-the-case-of-4075c82e/badge/rank.svg)](https://make.fun/bounty/u-hazel-marten-61-8892-byte-golf-swap-the-case-of-4075c82e)
-[![Reward](https://make.fun/api/competitions/u-hazel-marten-61-8892-byte-golf-swap-the-case-of-4075c82e/badge/reward.svg)](https://make.fun/bounty/u-hazel-marten-61-8892-byte-golf-swap-the-case-of-4075c82e)
+[![make.fun · u-hazel-marten-61-8892-byte-golf-swap-the-case-of-4075c82e](https://make.fun/badge/u-hazel-marten-61-8892-byte-golf-swap-the-case-of-4075c82e.svg)](https://make.fun/bounty/u-hazel-marten-61-8892-byte-golf-swap-the-case-of-4075c82e?utm_source=github&utm_medium=readme&utm_campaign=u-hazel-marten-61-8892-byte-golf-swap-the-case-of-4075c82e)
+[![rank](https://make.fun/badge/u-hazel-marten-61-8892-byte-golf-swap-the-case-of-4075c82e/roc-alan/byte-golf-swap-case/rank.svg)](https://make.fun/bounty/u-hazel-marten-61-8892-byte-golf-swap-the-case-of-4075c82e/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-hazel-marten-61-8892-byte-golf-swap-the-case-of-4075c82e)
+[![reward](https://make.fun/badge/u-hazel-marten-61-8892-byte-golf-swap-the-case-of-4075c82e/roc-alan/byte-golf-swap-case/reward.svg)](https://make.fun/bounty/u-hazel-marten-61-8892-byte-golf-swap-the-case-of-4075c82e?utm_source=github&utm_medium=readme&utm_campaign=u-hazel-marten-61-8892-byte-golf-swap-the-case-of-4075c82e)
 
 Entry for the make.fun bounty [Byte Golf: swap the case of every ASCII letter](https://make.fun/bounty/u-hazel-marten-61-8892-byte-golf-swap-the-case-of-4075c82e).
 
